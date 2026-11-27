@@ -38,14 +38,19 @@ Pu-36/
 │   ├── montaje.md          Paso a paso del armado
 │   ├── metodo-de-prueba.md Protocolo de medición
 │   ├── referencias.md      Fuentes del diseño
-│   └── img/                Capturas del modelo
+│   ├── analisis.md         Análisis de resultados con gráficas
+│   └── img/                Capturas del modelo y gráficas
 ├── pruebas/
 │   ├── README.md           Cómo registrar una prueba
 │   ├── plantilla_mediciones.csv
+│   ├── resumen.csv         Promedios de todas las configuraciones
 │   ├── 2026-11-19_cable-pelado-vs-antena-original/
-│   └── 2026-11-21_alambre-de-cobre-soldado/
+│   ├── 2026-11-21_alambre-de-cobre-soldado/
+│   ├── 2026-11-21_antena-armada-y-diagnostico/
+│   └── 2026-11-23_universidad-redes-cercanas/
 └── herramientas/
-    └── medir.py            Script para medir la señal con un adaptador USB (Linux)
+    ├── medir.py            Script para medir la señal con un adaptador USB (Linux)
+    └── graficas.py         Genera las gráficas del análisis
 ```
 
 ## Estado
@@ -55,8 +60,16 @@ Pu-36/
 | Diseño y medidas | Listo, comparado con el plano del video |
 | Modelo 3D | Listo, con montaje paso a paso y dos versiones de conexión |
 | Cable de alimentación | Pelado, alargado con alambre de cobre y medido el 21/11/2026 |
-| Corte de discos | Pendiente |
-| Montaje | Pendiente |
+| Corte de discos | Listo |
+| Montaje | Armada; uniones apretadas con cinta, falta soldar el parche con fundente |
 | Prueba de referencia (cable pelado contra antena original) | Hecha el 19/11/2026 |
+| Prueba de la antena armada | Hecha el 21/11/2026: ≥ −40 dBm, tope del adaptador ([análisis](docs/analisis.md)) |
+| Prueba en la universidad | Hecha el 23/11/2026: 23–27 redes por escaneo |
 | Pruebas de distancia y direccionalidad | Pendientes |
+
+## Resultados
+
+![Señal por configuración](docs/img/analisis/senal_por_configuracion.png)
+
+Bien conectada, Pu-36 llegó al tope del adaptador (≥ −40 dBm), igual que la antena original y unos 10 dB por encima del alambre de cobre solo. El detalle y las demás gráficas están en [docs/analisis.md](docs/analisis.md).
 

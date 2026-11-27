@@ -11,6 +11,7 @@ Comprobar que el empalme entre el vivo del coaxial y el alambre de cobre conduce
 - Dos mediciones con `herramientas/medir.py`:
   1. `alambre_soldado`: 5 escaneos.
   2. `alambre_soldado_quieto`: 8 escaneos sin tocar el adaptador ni el cable.
+  3. `alambre_soldado_repeticion`: 8 escaneos más, en la tarde, para confirmar.
 
 ## Resultados
 
@@ -19,6 +20,7 @@ Comprobar que el empalme entre el vivo del coaxial y el alambre de cobre conduce
 | Cable pelado (19/11) | 37,8 % | ≈ −77 | 4 |
 | Alambre soldado | 67,4 % | ≈ −60 | 35 |
 | **Alambre soldado, sin tocar** | **83,8 %** | **≈ −50** | **37** |
+| Alambre soldado, repetición | 81,5 % | ≈ −51 | 32 |
 | Antena original (19/11) | 100 % | ≥ −40 | 46 |
 
 Datos por escaneo en [mediciones.csv](mediciones.csv).

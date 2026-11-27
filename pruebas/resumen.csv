@@ -1,0 +1,11 @@
+configuracion,escaneos,senal_pct_promedio,senal_pct_min,senal_pct_max,dbm_aprox_promedio,redes_vistas_1er_escaneo
+pelado,5,37.8,35,42,-77,4
+original,5,100,100,100,-40,46
+alambre_soldado,5,67.4,9,95,-60,35
+alambre_soldado_quieto,8,83.8,75,89,-50,37
+alambre_soldado_repeticion,8,81.5,75,92,-51,32
+armada_cobre_en_corto,8,39.1,9,62,-77,2
+armada_cobre_en_corto_apuntada,8,47,39,55,-72,4
+solo_reflector_cobre_en_corto,8,56.9,35,62,-66,2
+solo_reflector_vivo_sin_cobre,8,70.9,62,79,-57,15
+pu36_unida_con_cinta,8,88.6,9,100,-47,16
