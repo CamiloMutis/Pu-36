@@ -68,3 +68,17 @@ Revisa que todos queden planos, paralelos y centrados.
 ## 10. Conectar
 
 Ver las dos versiones de conexión en [diseno.md](diseno.md#conexión).
+
+## Así quedó
+
+| De lado, en el trípode | Desde el frente | En la mano |
+|---|---|---|
+| ![Pu-36 de lado](img/fotos/pu36_lateral_tripode.jpg) | ![Pu-36 desde el frente](img/fotos/pu36_frente_tripode.jpg) | ![Pu-36 en la mano](img/fotos/pu36_en_la_mano.jpg) |
+
+- Va montada en un trípode pequeño con soporte de celular, sujeta con una brida. Así es fácil apuntarla y girarla en las pruebas.
+- Cada disco queda entre dos tuercas. El cable entra por detrás del reflector, y el frente de la antena es la punta larga de la varilla.
+
+**Lecciones del armado:**
+- En la lámina de cobre el estaño no agarra sin fundente.
+- El alambre de cobre no puede tocar el borde del agujero del reflector, porque hace corto (ver el [diagnóstico](../pruebas/2026-11-21_antena-armada-y-diagnostico/)).
+- Los discos delgados se doblan fácil: hay que enderezarlos antes de medir.

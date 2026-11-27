@@ -9,6 +9,14 @@ Antena WiFi casera direccional para 2,4 GHz, hecha con discos de lámina de cobr
 |---|---|
 | ![Versión 1](docs/img/version1_adaptador.png) | ![Versión 2](docs/img/version2_router.png) |
 
+## Así quedó
+
+| | |
+|---|---|
+| ![Pu-36 de lado](docs/img/fotos/pu36_lateral_tripode.jpg) | ![Pu-36 en la mano](docs/img/fotos/pu36_en_la_mano.jpg) |
+
+Más fotos en [docs/montaje.md](docs/montaje.md#así-quedó).
+
 ## Cómo nació
 
 Pu-36 es el proyecto del Grupo 2 para el curso de Redes (Universidad, semestre 2026-2). El encargo era construir una antena casera con materiales reciclados o de bajo costo y demostrar con mediciones que funciona.
@@ -39,7 +47,7 @@ Pu-36/
 │   ├── metodo-de-prueba.md Protocolo de medición
 │   ├── referencias.md      Fuentes del diseño
 │   ├── analisis.md         Análisis de resultados con gráficas
-│   └── img/                Capturas del modelo y gráficas
+│   └── img/                Capturas del modelo, gráficas y fotos reales
 ├── pruebas/
 │   ├── README.md           Cómo registrar una prueba
 │   ├── plantilla_mediciones.csv
